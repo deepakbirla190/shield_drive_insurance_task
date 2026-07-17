@@ -18,7 +18,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://www.shielddriveinsurance.com";
+const siteUrl = "https://shield-drive-insurance-task.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
