@@ -104,7 +104,7 @@ export default function QuoteForm() {
       if (makesRequestId.current === requestId) {
         setMakes(data.makes ?? []);
       }
-      // toast.success("Makes loaded successfully");
+      toast.success("Makes loaded successfully");
     } catch {
       if (makesRequestId.current === requestId) {
         setMakes([]);
@@ -173,11 +173,6 @@ async function onSubmit(values: LeadInput) {
     setModels([]);
   } catch (error) {
     toast.error(error instanceof Error ? error.message : "Failed to create lead");
-    // setSubmitError(
-    //   error instanceof Error
-    //     ? error.message
-    //     : "Something went wrong."
-    // );
 
     setSubmitState("error");
   }
