@@ -104,7 +104,7 @@ export default function QuoteForm() {
       if (makesRequestId.current === requestId) {
         setMakes(data.makes ?? []);
       }
-      toast.success("Makes loaded successfully");
+      // toast.success("Makes loaded successfully");
     } catch {
       if (makesRequestId.current === requestId) {
         setMakes([]);
